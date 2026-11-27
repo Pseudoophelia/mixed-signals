@@ -1,30 +1,64 @@
-# Audience Switch Audit
+# Mixed Signals
 
-A Claude skill that answers the question most competitor audits skip: which of your competitor's audiences would actually jump ship to you, and which ones are a waste of your budget.
+*Your competitor's customers are not as loyal as they look.*
 
-## What it does
+They say they love the brand. Then they post a complaint. Then they ask the internet, "is there something better?" That is a mixed signal. Most brands miss it.
 
-Most competitor audits stop at "here is their advantage." This one goes further:
+Mixed Signals reads what real people say about your rival: reviews, Reddit, TikTok and Instagram comments. Then it sorts their customers into three groups: still devoted, losing interest, and ready to switch.
 
-- Segments each competitor's audience by **why they buy** (aesthetic, function, trend, value, identity, gift, community), not demographics
-- Scores every segment on jump-ship signals vs loyalty signals, with the evidence quoted
-- Ranks them: movable now, movable with a trigger, brand royalty (yours and theirs)
-- Names the specific trigger that would move each group, like "one bad shipping delay" or "a creator they trust switching"
-- For each movable segment, describes the influencer niche, genre and personality to pair with it (never specific names), plus the anti-fits to avoid
-- Labels its confidence on every score and says plainly that it infers switching from public signals
+For each group that could be yours, you get:
+- why they bought in the first place
+- the one thing that would make them leave
+- the kind of creator they trust, so you know who should be the face of your brand
+- the proof, with a link to every post, and how sure the answer is
+
+Stop chasing everyone. Go after the ones who are already looking.
+
+---
+
+## Why your brand needs it
+
+- **Stop chasing the wrong people.** Some customers will love your rival forever. Mixed Signals shows you who they are, so you can let them go.
+- **Find the ones who are looking.** It finds the people who are upset, bored, or asking for something new, and tells you why they bought in the first place.
+- **Know what wins their heart.** Each group gets its own spark: a late package, a higher price, a favorite creator who switches, a trend that fades.
+- **Choose the right faces.** See below.
+- **Trust every word.** Each claim points to a real review or post. If it can't be proven, it is left out. Every score says how sure it is.
+
+## The faces of your brand
+
+Big followers do not win hearts. Trust does. Nobody switches because an ad told them to. They switch because someone they trust did. People change brands when someone they already trust makes the change feel safe.
+
+For every group you want to win, Mixed Signals tells you who that person is:
+
+- **Niche:** where that group spends its time online
+- **Genre:** the kind of videos and posts they trust
+- **Personality:** the voice that feels right, like warm, sharp, funny, calm, or fearless
+- **Never:** the kinds of creators that would turn them away
+
+No names. Just a clear picture of who to look for, so the faces of your brand look like they belong with it.
+
+## What you get
+
+A ranked map of your rival's customers:
+
+1. **Ready now:** unhappy or bored, and open to someone new
+2. **Ready with a spark:** loyal until one thing happens
+3. **Devoted:** theirs (leave them) and yours (keep them close)
+
+Each one comes with why they buy, the proof, the spark, the right creator, and how sure the answer is.
 
 ## How to use it
 
-Give it your brand and 2 to 3 competitors. Optional: your category and market, plus any reviews or survey data you already have. It pulls public signals (reviews, Reddit threads, TikTok and Instagram comments, "alternative to X" posts), cites a source for every claim, and drops what it cannot source.
+Tell it your brand and 2 or 3 rivals. If you like, add your category, your market, and any reviews you already have. It reads public reviews, Reddit, TikTok and Instagram comments, and "alternative to" posts.
 
 ## Install
 
-Zip the `audience-switch-audit` folder and upload it in Claude under Settings, Capabilities, Skills. Start with `SKILL.md`.
+Zip the `mixed-signals` folder. In Claude, open Settings, then Capabilities, then Skills, and upload it. Start with `SKILL.md`.
 
-## Example (illustrative)
+## Example (made up)
 
-A mock run of Owala auditing Stanley might flag Stanley's "bought it for the trend" segment as movable now (trend fatigue; trigger: a creator they follow switching bottles), while gift buyers stay brand royalty you will never win. That example is a shape illustration only. A real run cites actual threads and reviews for every row.
+Owala looking at Stanley. A run might find that Stanley's "I bought it because everyone has one" buyers are getting tired and looking for the next thing. Their spark: a creator they follow switching bottles. The right face: a trusted, everyday-life voice, not a hype account. Gift buyers stay with Stanley. This is a made-up picture of the result, not real data. A real run shows real posts for every row.
 
-## Honesty
+## An honest note
 
-This audit infers switching likelihood from public signals. It does not know what any individual will do. Treat the output as a targeting hypothesis to test, not a fact. Each score carries a confidence label, and the report ends with what would raise it, like your own review data or a small survey.
+Mixed Signals reads public posts to guess who might switch. That is a strong clue, not a promise. Every score says how sure it is and what would make it surer.
