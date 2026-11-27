@@ -6,7 +6,7 @@ They say they love the brand. Then they post a complaint. Then they ask the inte
 
 Mixed Signals reads what real people say about your rival: reviews, Reddit, TikTok and Instagram comments. Then it sorts their customers into three groups: still devoted, losing interest, and ready to switch.
 
-For each group that could be yours, you get:
+**Get a full report on your rival's customers:** who is devoted, who is losing interest, and who is ready to switch. For each group that could be yours, you get:
 - why they bought in the first place
 - the one thing that would make them leave
 - the kind of creator they trust, so you know who should be the face of your brand
